@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Antara Parab | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0a0a0a;
+      color: #e0e0e0;
+    }
+
+    /* NAV */
+    nav {
+      position: fixed; top: 0; width: 100%;
+      background: #0a0a0acc;
+      backdrop-filter: blur(10px);
+      padding: 16px 40px;
+      display: flex; justify-content: space-between; align-items: center;
+      z-index: 100;
+      border-bottom: 1px solid #1f1f1f;
+    }
+    nav .logo { font-size: 1.2rem; font-weight: 700; color: #00d4ff; }
+    nav ul { list-style: none; display: flex; gap: 28px; }
+    nav ul a { color: #aaa; text-decoration: none; font-size: 0.9rem; transition: color 0.3s; }
+    nav ul a:hover { color: #00d4ff; }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: center;
+      text-align: center;
+      padding: 100px 20px 60px;
+      background: radial-gradient(ellipse at top, #0d1f2d 0%, #0a0a0a 70%);
+    }
+    .hero h1 { font-size: 3.5rem; font-weight: 800; color: #fff; }
+    .hero h1 span { color: #00d4ff; }
+    .hero p {
+      margin-top: 16px; font-size: 1.2rem; color: #aaa; max-width: 500px;
+    }
+    .hero .btns { margin-top: 32px; display: flex; gap: 16px; }
+    .btn {
+      padding: 12px 28px; border-radius: 8px;
+      font-size: 0.95rem; font-weight: 600;
+      text-decoration: none; transition: all 0.3s;
+    }
+    .btn-primary { background: #00d4ff; color: #0a0a0a; }
+    .btn-primary:hover { background: #00b8e0; transform: translateY(-2px); }
+    .btn-outline { border: 2px solid #00d4ff; color: #00d4ff; }
+    .btn-outline:hover { background: #00d4ff22; transform: translateY(-2px); }
+
+    /* SECTIONS */
+    section { padding: 80px 40px; max-width: 900px; margin: 0 auto; }
+    section h2 {
+      font-size: 2rem; font-weight: 700; color: #fff;
+      margin-bottom: 40px;
+      border-left: 4px solid #00d4ff; padding-left: 16px;
+    }
+
+    /* ABOUT */
+    .about p { color: #bbb; line-height: 1.8; font-size: 1rem; }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+      gap: 16px;
+    }
+    .skill-card {
+      background: #111; border: 1px solid #222;
+      border-radius: 10px; padding: 20px 16px;
+      text-align: center; font-size: 0.9rem; color: #ccc;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .skill-card:hover { border-color: #00d4ff; transform: translateY(-4px); }
+    .skill-card span { display: block; font-size: 1.8rem; margin-bottom: 8px; }
+
+    /* PROJECTS */
+    .projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .project-card {
+      background: #111; border: 1px solid #222;
+      border-radius: 12px; padding: 28px 24px;
+      transition: border-color 0.3s, transform 0.3s;
+    }
+    .project-card:hover { border-color: #00d4ff; transform: translateY(-4px); }
+    .project-card h3 { color: #fff; margin-bottom: 10px; font-size: 1.1rem; }
+    .project-card p { color: #888; font-size: 0.88rem; line-height: 1.7; }
+    .project-card .tags { margin-top: 16px; display: flex; gap: 8px; flex-wrap: wrap; }
+    .tag {
+      background: #00d4ff18; color: #00d4ff;
+      padding: 4px 10px; border-radius: 20px; font-size: 0.75rem;
+    }
+    .project-card a {
+      display: inline-block; margin-top: 16px;
+      color: #00d4ff; font-size: 0.85rem; text-decoration: none;
+    }
+    .project-card a:hover { text-decoration: underline; }
+
+    /* CONTACT */
+    .contact-links { display: flex; flex-direction: column; gap: 16px; }
+    .contact-links a {
+      color: #bbb; text-decoration: none; font-size: 1rem;
+      display: flex; align-items: center; gap: 12px;
+      transition: color 0.3s;
+    }
+    .contact-links a:hover { color: #00d4ff; }
+
+    /* FOOTER */
+    footer {
+      text-align: center; padding: 30px;
+      color: #444; font-size: 0.85rem;
+      border-top: 1px solid #1a1a1a;
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Antara.</div>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>Hi, I'm <span>Antara Parab</span></h1>
+  <p>BScIT Student & Aspiring Full Stack Developer based in Mumbai 🚀</p>
+  <div class="btns">
+    <a href="#projects" class="btn btn-primary">View Projects</a>
+    <a href="https://github.com/yourusername" target="_blank" class="btn btn-outline">GitHub</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <h2>About Me</h2>
+  <p>
+    I'm a 3rd year BScIT student at Vidyalankar School of Information Technology, Mumbai.
+    I'm passionate about building things for the web and currently on a structured path to
+    become a Full Stack Developer — learning HTML, CSS, JavaScript, React, Node.js, and MongoDB.
+    I enjoy turning ideas into real projects and I'm always looking to grow through hands-on work.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card"><span>🌐</span>HTML</div>
+    <div class="skill-card"><span>🎨</span>CSS</div>
+    <div class="skill-card"><span>☕</span>Java</div>
+    <div class="skill-card"><span>🐍</span>Python</div>
+    <div class="skill-card"><span>⚙️</span>C / C++</div>
+    <div class="skill-card"><span>🔧</span>Git & GitHub</div>
+    <div class="skill-card"><span>🗄️</span>SQL Basics</div>
+    <div class="skill-card"><span>📚</span>Learning JS</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>🌱 Portfolio Website</h3>
+      <p>Personal portfolio to showcase my skills, projects, and journey as a developer. Built with pure HTML & CSS.</p>
+      <div class="tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+      </div>
+      <a href="https://github.com/yourusername/portfolio" target="_blank">→ View on GitHub</a>
+    </div>
+    <div class="project-card">
+  <h3>🌱 HydroGrow — Urban Hydroponics Guide</h3>
+  <p>A web guide on growing food without soil, built for urban homes and Mumbai apartments. Covers setup, microgreens, and beginner tips.</p>
+  <div class="tags">
+    <span class="tag">HTML</span>
+    <span class="tag">CSS</span>
+  </div>
+  <a href="https://github.com/AntaraParab/hydroponics" target="_blank">→ View on GitHub</a>
+</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2>Contact</h2>
+  <div class="contact-links">
+    <a href="mailto:youremail@gmail.com">📧 parabantara17@gmail.com</a>
+    <a href="https://github.com/yourusername" target="_blank">🐙 https://github.com/AntaraParab</a>
+  </div>
+</section>
+
+<footer>
+  Built with ❤️ by Antara Parab
+</footer>
+
+</body>
+</html>
